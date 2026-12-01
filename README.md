@@ -2,6 +2,8 @@
 
 **Question:** which half-hours of Great Britain's electricity demand were genuinely unusual, beyond the normal daily, weekly and seasonal pattern?
 
+**Why it matters:** grid operators and energy suppliers plan generation around expected demand, and unusual days are where forecasts miss and balancing gets expensive. This pipeline removes the normal daily and weekly pattern so only real surprises are flagged. It runs end to end in Databricks with data checks and MLflow tracking, so it can be rerun and audited without manual work.
+
 **Data:** [NESO Historic Demand Data](https://www.neso.energy/data-portal/historic-demand-data), 2018–2023: 105,168 half-hours.
 **Tools:** Databricks, PySpark, Spark SQL, Python (pandas, statsmodels, scikit-learn), MLflow.
 
